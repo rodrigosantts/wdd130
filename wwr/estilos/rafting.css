@@ -24,6 +24,23 @@ footer {
     margin: 0 auto;
 }
 
+header {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    align-items: center;
+    text-decoration: none;
+}
+
+.navegacao {
+    display: flex;
+
+}
+
+header img {
+    width: 120px;
+    height: auto;
+}
+
 h1,
 h2 {
     font-family: var(--fonte-titulo);
@@ -39,12 +56,20 @@ article {
     padding: 8px;
 }
 
-.redes-sociais a {
-    text-decoration: none;
+section h2 {
+    text-align: center;
+}
+
+.historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    align-items: center;
 }
 
 .hero {
     position: relative;
+
 }
 
 .hero img {
@@ -75,4 +100,39 @@ h1 {
     bottom: 20px;
     left: 20px;
     background-color: rgba(0, 180, 216, 0.7);
+}
+
+.hero h1 {
+    position: absolute;
+}
+
+.passeios {
+    text-align: center;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.aventura {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px
+}
+
+.aventura img {
+    width: 100%;
+    height: 100px;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 20px;
+    background-color: aquamarine;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 15;
+    text-decoration: none;
 }
