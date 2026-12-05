@@ -107,8 +107,7 @@ h1 {
     padding: 16px;
     text-align: center;
     color: white;
-    opacity: 0.7;
-    background-color: #1c4e68;
+    background-color: #0076b686;
 }
 
 .hero article img {
@@ -121,7 +120,11 @@ h1 {
     width: 90%;
     bottom: 20px;
     left: 20px;
-    background-color: #65e5ffb8;
+    background-color: rgba(2, 61, 138, 0.705);
+}
+
+.hero article p {
+    color: #fff;
 }
 
 .hero h1 {
