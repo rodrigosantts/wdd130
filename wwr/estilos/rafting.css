@@ -156,7 +156,8 @@ footer {
     grid-template-columns: 1fr auto;
     align-items: center;
     padding: 20px;
-    background-color: aquamarine;
+    background-color: #103e5db7;
+    color: white;
 }
 
 .redes-sociais {
