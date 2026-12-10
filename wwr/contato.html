@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Entre em contato com a Rafting Ventura, tire suas dúvidas e agende sua próxima aventura de rafting. Venha viver momentos inesquecíveis!">
+    <meta name="author" content="Rodrigo Santos">
+    <title>Fale Conosco | Rafting Ventura</title>
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="imagens/logo-rafting.png" alt="Emblema de Rafting com Pinheiros e Ondas">
+        <nav>
+            <ul class="navegacao">
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contato">
+            <div class="informacoes-empresa">
+                <h1>Rafting Ventura</h1>
+                <p>123 Rua Principasl do Rio</p>
+                <p>Foz do Igaçu</p>
+                <p>+55 79 99999-9999</p>
+                <p>rventura@rafting.com</p>
+            </div>
+            <div class="formulario">
+                <form action="">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite aqui" required>
+
+                    <label for="email-usuario">E-mail</label>
+                    <input type="email" name="email-usuario" id="email-usuario"
+                      placeholder="Digite aqui" required>
+                    <fieldset>
+                        <legend>Proposito da Mensagem</legend>
+                        <label for="proposito-mensagem">Consulta Geral</label>
+                        <input type="radio" name="proposito" id="proposito-mensagem">
+
+                        <label for="pergunta-reserva">Pergunta sobre Reserva</label>
+                        <input type="radio" name="proposito" id="pergunta-reserva">
+
+                        <label for="sugestao-site">Sugestão</label>
+                        <input type="radio" name="proposito" id="sugestao-site">
+                    </fieldset>
+
+                    <div class="Mensagem">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea name="mensagem" id="mensagem" placeholder="Digite aqui"
+                          required></textarea>
+                    </div>
+                    <div class="newsletter">
+                        <label for="newsletter">Quero receber a newsletter mensal</label>
+                        <input type="checkbox" name="newsletter" id="newsletter">
+                    </div>
+
+                    <button type="submit">Entrar em Contato!</button>
+
+                </form>
+            </div>
+            <div class="mapa">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d30635.29157594943!2d-46.30569902451639!3d-23.97187570899604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1796785469253!5m2!1spt-BR!2sbr"
+                  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+        <section class="equipe">
+            <h2>Nossa Equipe</h2>
+            <div class="funcionarios">
+                <figure>
+                    <img src="imagens/tecnica-equipamentos.jpg"
+                      alt="Técnica de Equipamentos Rafting">
+                    <figcaption>
+                        <h3>Cecília Machado</h3>
+                        <p>Tecnica de Equipamentos</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/instrutor-rafting.jpg" alt="Instrutor Rafting">
+                    <figcaption>
+                        <h3>Lucas Oliveira</h3>
+                        <p>Instrutor Rafting</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/guia-turistico-rafting.jpg"
+                      alt="Guia Turistico Rafting Ventura">
+                    <figcaption>
+                        <h3>Pedro Reis</h3>
+                        <p>Guia Turistico</p>
+                    </figcaption>
+                </figure>
+            </div>
+
+        </section>
+
+    </main>
+    <footer>
+        <p>©2026 ❖ Rafting Ventura ❖ Rodrigo Santos</p>
+        <nav class="redes-sociais">
+            <a href="https://www.facebook.com/">
+                <img src="imagens/facebook-bw.svg" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/">
+                <img src="imagens/instagram-bw.svg" alt="Instagram">
+            </a>
+            <a href="https://web.whatsapp.com/">
+                <img src="imagens/whatsapp-bw.svg" alt="WhatsApp">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
